@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "travel-planner": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["app/mcp_server.py"]
+    }
+  }
+}

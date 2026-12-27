@@ -1,0 +1,21 @@
+# 自己的旅遊資料（資料庫、自動備份、執行紀錄），不可上傳
+data/
+*.db-*
+*.xlsx
+*.csv
+*.zip
+*.log
+# 只有附的景點資料可以上傳
+*.db
+!seed/travel.db
+# Python 快取
+__pycache__/
+*.pyc
+# 編輯器與工具設定
+.claude/
+.vscode/
+.idea/
+# 憑證與環境變數
+.env
+*.pem
+*.key

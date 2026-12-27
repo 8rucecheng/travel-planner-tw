@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>旅遊規劃工具</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317324d'/%3E%3Cpath d='M16 6a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z' fill='%23e2553f'/%3E%3Ccircle cx='16' cy='13' r='2.6' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="css/map.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<nav class="nav" aria-label="主選單">
+  <div class="brand" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3a10 10 0 0 0-10 10c0 7 10 17 10 17s10-10 10-17A10 10 0 0 0 16 3z" fill="#E2553F"/><circle cx="16" cy="13" r="3.8" fill="#fff"/></svg></div>
+  <a href="#explore" data-view="explore"><svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg>旅遊資訊瀏覽</a>
+  <a href="#tips" data-view="tips"><svg viewBox="0 0 24 24"><path d="M9.5 18h5M10.5 21h3M12 3a6 6 0 0 0-3.7 10.7c.7.6 1.2 1.4 1.2 2.3h5c0-.9.5-1.7 1.2-2.3A6 6 0 0 0 12 3z"/></svg>旅遊tips</a>
+  <a href="#proposals" data-view="proposals"><svg viewBox="0 0 24 24"><circle cx="8.5" cy="11" r="3"/><path d="M2.5 20.5c0-3.4 2.6-5.5 6-5.5s6 2.1 6 5.5"/><path d="M13 3.5h8.5v6.3h-4.2L14.8 12V9.8H13z"/></svg>旅遊成員提案</a>
+  <a href="#plan" data-view="plan"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H16a3.5 3.5 0 0 0 0-7H8a3.5 3.5 0 0 1 0-7h7.5" transform="translate(0 1)"/></svg>旅遊規劃</a>
+  <a href="#settings" data-view="settings"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2.3"/><circle cx="8" cy="17" r="2.3"/></svg>設定</a>
+  <button type="button" id="quit" class="quit"><svg viewBox="0 0 24 24"><path d="M12 4v8M7 7a7 7 0 1 0 10 0"/></svg>關閉</button>
+</nav>
+<section class="panel" id="panel" aria-label="清單"></section>
+<main class="stage" id="stage">
+  <div id="map" aria-label="離線地圖"></div>
+  <div class="tools" id="tools" role="toolbar" aria-label="地圖工具"></div>
+  <div class="maphint" id="maphint" role="status" hidden></div>
+  <div class="mapfoot"><span id="cursor"></span><span class="credit">底圖：國土數值情報（行政區域・鐵道・高速道路・湖沼，國土交通省）加工、SmartNews SMRI、Natural Earth｜Leaflet</span></div>
+  <aside class="detail" id="detail" aria-label="旅遊資訊內容" hidden></aside>
+</main>
+<section class="page" id="page" hidden></section>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<noscript>請開啟瀏覽器的 JavaScript。</noscript>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="js/mapcore.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
